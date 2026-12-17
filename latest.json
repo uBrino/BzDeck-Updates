@@ -1,6 +1,6 @@
 {
-  "version": "7.4.3.0",
-  "url": "https://raw.githubusercontent.com/uBrino/BzDeck-Updates/main/updates/v7.4.3.0/BzDeck-Core-Update.zip",
-  "sha256": "24a20bd678a4317c354f4af755ced680ffa2321e1839a725bd4bc047df9d0f0d",
-  "notes": "Atualização do BzDeck."
+    "version":  "7.4.4.0",
+    "url":  "https://raw.githubusercontent.com/uBrino/BzDeck-Updates/main/updates/v7.4.4.0/BzDeck-Core-Update.zip",
+    "sha256":  "28e4842193217b96ac9e7568bd2984a380181814d9b3e70bfa74d234ca86d3a0",
+    "notes":  "Atualização do BzDeck."
 }
